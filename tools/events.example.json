@@ -1,0 +1,25 @@
+{
+  "MyJam2026": {
+    "folders": [
+      "26031401",
+      "26031402"
+    ],
+    "local_out": "~/Videos/MyJam2026",
+    "server_out": "/srv/storage/MyJam2026",
+    "labels": {
+      "Round": {
+        "prelims": "Filtro",
+        "semifinals": "Semifinales",
+        "top 16": "Top 16",
+        "top 8": "Top 8",
+        "judges demo": "Demo",
+        "finals": "Final"
+      },
+      "Style": {
+        "popping": "Popping",
+        "openstyle": "Open Style",
+        "hiphop": "Hip Hop"
+      }
+    }
+  }
+}
